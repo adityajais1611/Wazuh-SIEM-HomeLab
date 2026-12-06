@@ -21,8 +21,15 @@ This project documents my journey of building and experimenting with a SIEM home
 - Monitored authentication and system logs.
 - Generated SSH authentication failures in a controlled lab environment.
 - Investigated SSH brute-force alerts (Wazuh Rule ID: 2502).
+- Configured Wazuh File Integrity Monitoring (FIM) for Linux system files and a dedicated test directory.
+- Investigated FIM alerts for new files (Rule ID: 554) and integrity changes (Rule ID: 550).
 - Experimented with Linux user activity monitoring and auditing.
 - Explored security alerts and endpoint monitoring through the Wazuh Dashboard.
+
+## 📁 Investigation Reports
+
+- [SSH Authentication Monitoring & Investigation](investigations/ssh-brute-force-detection.md)
+- [File Integrity Monitoring (FIM)](investigations/file-integrity-monitoring.md)
 
 ## 🛠️ Tools & Technologies
 
