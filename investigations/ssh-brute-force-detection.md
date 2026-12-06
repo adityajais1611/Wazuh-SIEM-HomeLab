@@ -33,4 +33,15 @@ This experiment demonstrated how a SIEM platform can help monitor authentication
 ---
 
 **Environment:** Personal cybersecurity home lab  
+
+## 8. Evidence
+
+### SSH Authentication Failure Alert Details
+
+![SSH Rule 2502 Alert Details](../screenshots/ssh-rule-2502-alert-details.png)
+
+### SSH Authentication Failure Events
+
+![SSH Rule 2502 Events](../screenshots/ssh-rule-2502-events.png)
+
 **Status:** Completed
