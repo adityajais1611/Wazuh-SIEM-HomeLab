@@ -144,31 +144,31 @@ This investigation is part of my ongoing work to develop practical Blue Team and
 
 ## 9. Evidence
 
-All evidence screenshots are stored in `screenshots/fim/`.
+All evidence screenshots are stored in `screenshots/FIM%20Screenshots/`.
 
 ### 9.1 Syscheck Configuration
 
-![Wazuh FIM Configuration](../screenshots/fim/fim-ossec-config.png)
+![Wazuh FIM Configuration](../screenshots/FIM%20Screenshots/fim-ossec-config.png)
 
 ### 9.2 FIM Event Overview
 
-![FIM Events Overview](../screenshots/fim/fim-events-overview.png)
+![FIM Events Overview](../screenshots/FIM%20Screenshots/fim-events-overview.png)
 
 ### 9.3 New File Detection
 
 **New file event:**
 
-![New File Event](../screenshots/fim/fim-new-file-event.png)
+![New File Event](../screenshots/FIM%20Screenshots/fim-new-file-event.png)
 
 **New file alert details:**
 
-![New File Alert Details](../screenshots/fim/fim-new-file-alert-details.png)
+![New File Alert Details](../screenshots/FIM%20Screenshots/fim-new-file-alert-details.png)
 
 ### 9.4 File Modification Detection
 
-![File Modification Alert Details](../screenshots/fim/fim-file-modification-alert-details.png)
+![File Modification Alert Details](../screenshots/FIM%20Screenshots/fim-file-modification-alert-details.png)
 
 ### 9.5 Sensitive System File Integrity Change
 
-![Gshadow Integrity Details](../screenshots/fim/fim-gshadow-integrity-details.png)
+![Gshadow Integrity Details](../screenshots/FIM%20Screenshots/fim-gshadow-integrity-details.png)
 
