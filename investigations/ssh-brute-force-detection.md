@@ -40,11 +40,11 @@ Two matching events were observed in the Wazuh Dashboard.
 
 ### Evidence: Authentication Failure Events
 
-![SSH Rule 2502 Events](../screenshots/ssh/ssh-rule-2502-events.png)
+![SSH Rule 2502 Events](../screenshots/SSH%20Screenshots/ssh-rule-2502-events.png)
 
 ### Evidence: Alert Details
 
-![SSH Rule 2502 Alert Details](../screenshots/ssh/ssh-rule-2502-alert-details.png)
+![SSH Rule 2502 Alert Details](../screenshots/SSH%20Screenshots/ssh-rule-2502-alert-details.png)
 
 ## 5. Detection: Successful SSH Authentication
 
@@ -66,11 +66,11 @@ This provided additional context for investigating authentication activity.
 
 ### Evidence: Successful Authentication Event
 
-![SSH Rule 5715 Events](../screenshots/ssh/ssh-rule-5715-events.png)
+![SSH Rule 5715 Events](../screenshots/SSH%20Screenshots/ssh-rule-5715-events.png)
 
 ### Evidence: Successful Authentication Details
 
-![SSH Rule 5715 Alert Details](../screenshots/ssh/ssh-rule-5715-alert-details.png)
+![SSH Rule 5715 Alert Details](../screenshots/SSH%20Screenshots/ssh-rule-5715-alert-details.png)
 
 ## 6. Investigation & Analysis
 
