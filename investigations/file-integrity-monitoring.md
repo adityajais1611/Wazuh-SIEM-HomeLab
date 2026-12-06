@@ -141,3 +141,34 @@ This investigation is part of my ongoing work to develop practical Blue Team and
 **Project Status:** Completed
 
 > **Security note:** Screenshots published in this repository should be reviewed and redacted to avoid exposing private IP addresses, usernames, hostnames, file contents, or password hashes.
+
+## 9. Evidence
+
+All evidence screenshots are stored in `screenshots/fim/`.
+
+### 9.1 Syscheck Configuration
+
+![Wazuh FIM Configuration](../screenshots/fim/fim-ossec-config.png)
+
+### 9.2 FIM Event Overview
+
+![FIM Events Overview](../screenshots/fim/fim-events-overview.png)
+
+### 9.3 New File Detection
+
+**New file event:**
+
+![New File Event](../screenshots/fim/fim-new-file-event.png)
+
+**New file alert details:**
+
+![New File Alert Details](../screenshots/fim/fim-new-file-alert-details.png)
+
+### 9.4 File Modification Detection
+
+![File Modification Alert Details](../screenshots/fim/fim-file-modification-alert-details.png)
+
+### 9.5 Sensitive System File Integrity Change
+
+![Gshadow Integrity Details](../screenshots/fim/fim-gshadow-integrity-details.png)
+
