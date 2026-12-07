@@ -30,6 +30,7 @@ This project documents my journey of building and experimenting with a SIEM home
 
 - [SSH Authentication Monitoring & Investigation](investigations/ssh-brute-force-detection.md)
 - [File Integrity Monitoring (FIM)](investigations/file-integrity-monitoring.md)
+- [Linux User & Account Activity Monitoring](investigations/linux-user-account-management.md)
 
 ## 🛠️ Tools & Technologies
 
